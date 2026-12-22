@@ -1,0 +1,7 @@
+rec.onnx: PP-OCRv6 small recognition model (PaddleOCR, Copyright Baidu / PaddlePaddle Authors), Apache License 2.0.
+ONNX conversion by RapidOCR (Apache License 2.0). Changed for this app: the output keeps only the Latin letters,
+digits, punctuation and mathematical signs listed in chars.txt, and the weights are stored with 16 bits.
+https://github.com/PaddlePaddle/PaddleOCR · https://github.com/RapidAI/RapidOCR · https://www.apache.org/licenses/LICENSE-2.0
+
+engine.wasm: ONNX Runtime Web (Copyright Microsoft Corporation), MIT License.
+https://github.com/microsoft/onnxruntime
