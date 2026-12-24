@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Apuntes",
-  "short_name": "Apuntes",
+  "name": "NotebookON",
+  "short_name": "NotebookON",
   "description": "Apuntes a mano con lápiz, guardados en tu propia carpeta.",
   "lang": "es",
   "start_url": "./",

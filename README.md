@@ -1,4 +1,4 @@
-# Apuntes
+# NotebookON
 
 App compilada para tomar apuntes a mano. Se instala desde Edge o Chrome y guarda los cuadernos en una carpeta del propio dispositivo.
 
