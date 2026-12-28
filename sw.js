@@ -5,8 +5,8 @@ const FILES = {
  "assets/dist-js-D7H4JMsg.js": "824edfec36e86ed2808505b08af92155de6b9242cd737bf191d2142bdb374b39",
  "assets/dist-js-Q1MTmtmV.js": "e867e2b0e58f401573b0cedaa95a3a3b811bfecd6f77f1489c327ac82d3e4c11",
  "assets/event-D7e9eHH2.js": "bfdc1243a986210aa5c4bbbaece977f0d4e9a0b3f8ff0bb373074e4d52e53166",
- "assets/index-BakUgMpF.js": "13b0939393b4f67ccc76d2590b7dabc5feb3a7b270d7510a59d5dcfe3c93adeb",
- "assets/index-BxZZ6_Q5.css": "278f02df3e887c713187100ec2cb6cc6249a3fc5202494294ddd13a594aa5838",
+ "assets/index-CQ7bkyoY.js": "46dfcf1b66deeb46184b123d7acbc334211db80adc2cd68adacf22e3ddc02209",
+ "assets/index-CYSm0V3V.css": "78db25622dc503566bcdf324f77c2f1872133cdeda3514bcd2462363247b0f06",
  "assets/index.esm-Cp4SdiAu.js": "4ab5f5ef540ebe59a89b66886470425a3526eba1c996ea0fb9a9772a6295f801",
  "assets/math-DdLzXmxH.woff2": "f61587198a950a4d5025074dbf0405332aa37a2071502e5352b6d9d77f89de29",
  "assets/pdf.worker.min-CIqJB0yW.mjs": "1e64c8240e54735ec5913b37acd5134747799cb8c6bb3777c70adbc01232d2aa",
@@ -14,12 +14,13 @@ const FILES = {
  "icons/192.png": "c17929e1bb6d78bad36e49ca12b2f96d6521db235fff06d38d3662b50198353f",
  "icons/512.png": "d30283a068f478d1e5e84e1edfee56b7bf523081d91f7cddf7a2a16451dc0328",
  "icons/maskable.png": "ca550cdb4ba86dba1360386fd734b27c7018c6bf91255c61b6ceabc9f54d65c4",
- "index.html": "6aeb4df0c23ddb79f00c5148af32a558d672eb1df408da67669aab22ad83a08f",
+ "index.html": "93a1b5109e8377a883c2ea31f2171c79e20055c77da27535a8fa0c604b7bb3da",
  "licencias.md": "9ee1363b530cd507be648be5e8fa1d74dbdbdc2e9fec1d23c0ade4dcb40cd053",
  "manifest.webmanifest": "4b671f8be16e866c112034964682408ffa1ee26c2ae6d4c3ab404979731874c2",
- "ocr/LICENSE.txt": "5a408b314339919936fd47b653a4809c216c76cb106cef5c2072f802e332a7d6",
+ "ocr/LICENSE.txt": "95d03756355c512b82e0a72fa705505a72e323646fe41e852a656fff29acb1ec",
  "ocr/chars.txt": "2ade00d1129c30d2a933cb2e0cc19580c62dd90abe088da2f0ace46a99bb1068",
  "ocr/engine.wasm": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d",
+ "ocr/math.bin": "57dc1d344dfd36964027a31a57f8b836bab9c5e048725b871b59d01e1b8c154d",
  "ocr/rec.onnx": "7bc4e18bf482f851666d958235d53ad1a4fa645f491bca4ddebd1bc547116005"
 }; // path -> SHA-256
 const CACHE = 'apuntes-app';

@@ -5,3 +5,7 @@ https://github.com/PaddlePaddle/PaddleOCR · https://github.com/RapidAI/RapidOCR
 
 engine.wasm: ONNX Runtime Web (Copyright Microsoft Corporation), MIT License.
 https://github.com/microsoft/onnxruntime
+
+math.bin: network of NotebookON for handwritten sums, taught with the MathWriting dataset (Copyright Google LLC),
+licence CC BY-NC-SA 4.0: not for commercial use. https://creativecommons.org/licenses/by-nc-sa/4.0
+Gervais, Fadeeva, Maksai: "MathWriting: A Dataset For Handwritten Mathematical Expression Recognition", 2024.
