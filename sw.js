@@ -20,7 +20,7 @@ const FILES = {
  "ocr/LICENSE.txt": "95d03756355c512b82e0a72fa705505a72e323646fe41e852a656fff29acb1ec",
  "ocr/chars.txt": "2ade00d1129c30d2a933cb2e0cc19580c62dd90abe088da2f0ace46a99bb1068",
  "ocr/engine.wasm": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d",
- "ocr/math.bin": "57dc1d344dfd36964027a31a57f8b836bab9c5e048725b871b59d01e1b8c154d",
+ "ocr/math.bin": "382236ae8233d6e4196ec3f1809fa077c5facc2220614883ca17c30a4cc23e93",
  "ocr/rec.onnx": "7bc4e18bf482f851666d958235d53ad1a4fa645f491bca4ddebd1bc547116005"
 }; // path -> SHA-256
 const CACHE = 'apuntes-app';
